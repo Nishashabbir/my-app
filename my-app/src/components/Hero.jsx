@@ -23,7 +23,7 @@ export default function Hero({ marqueeRef }) {
           Hi, I am <span className="hero__name">Nisha Shabbir</span>.
         </p>
         <p>
-          My goal is to create fast, scalable, and user-focused websites &mdash; especially for e-commerce, personal brands, and business platforms that need both strong visuals and practical functionality.
+          I create full-stack web experiences using React, JavaScript, and Python, and work with Microsoft Azure to support reliable cloud solutions. I also use AI and automation tools like n8n and GoHighLevel to build practical, efficient workflows.
         </p>
       </aside>
 
