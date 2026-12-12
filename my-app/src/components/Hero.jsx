@@ -5,10 +5,13 @@ const navigation = [
   { label: 'ABOUT', href: '#statement' },
   { label: 'SERVICES', href: '#skills' },
   { label: 'WORK', href: '#projects' },
-  { label: 'BLOG', href: '#certifications' },
+  { label: 'BLOG', href: 'https://www.linkedin.com/in/nisha-shabbir-696758308/' },
   { label: 'CONTACT US', href: '#contact' },
 ]
-const socials = ['TIKTOK', 'INSTAGRAM', 'BEHANCE']
+const socials = [
+  { label: 'LINKEDIN', href: 'https://www.linkedin.com/in/nisha-shabbir-696758308/' },
+  { label: 'GITHUB', href: 'https://github.com/Nishashabbir' },
+]
 
 export default function Hero({ marqueeRef }) {
   return (
@@ -16,6 +19,9 @@ export default function Hero({ marqueeRef }) {
       <div className="hero__background" aria-hidden="true" />
 
       <aside className="hero__description" aria-label="About me">
+        <p className="hero__intro">
+          Hi, I am <span className="hero__name">Nisha Shabbir</span>.
+        </p>
         <p>
           My goal is to create fast, scalable, and user-focused websites &mdash; especially for e-commerce, personal brands, and business platforms that need both strong visuals and practical functionality.
         </p>
@@ -26,7 +32,11 @@ export default function Hero({ marqueeRef }) {
           {navigation.map((item) => <a href={item.href} key={item.label}>{item.label}</a>)}
         </div>
         <div className="hero__nav-column">
-          {socials.map((item) => <a href="#" key={item}>{item}</a>)}
+          {socials.map((item) => (
+            <a href={item.href} key={item.label} target="_blank" rel="noreferrer">
+              {item.label}
+            </a>
+          ))}
         </div>
       </nav>
 

@@ -42,6 +42,20 @@
   font: 400 clamp(12px, .82vw, 16px)/1.28 Arial, Helvetica, sans-serif;
 }
 
+.hero__intro {
+  font-size: clamp(16px, 1.15vw, 22px);
+  line-height: 1.15;
+}
+
+.hero__name {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #e0000a;
+  text-decoration-thickness: .12em;
+  text-underline-offset: .14em;
+}
+
 .hero__description p { margin: 0 0 13px; }
 
 .hero__navigation {
