@@ -11,6 +11,8 @@ import ProjectShowcase from './components/ProjectShowcase'
 import SystemsSection from './components/SystemsSection'
 import CertificationsSection from './components/CertificationsSection'
 import ContactSection from './components/ContactSection'
+import LocationSection from './components/LocationSection'
+import SiteFooter from './components/SiteFooter'
 import StatementSection from './components/StatementSection'
 import useScrollMarquee from './hooks/useScrollMarquee'
 import './App.css'
@@ -35,6 +37,8 @@ function App() {
         <SystemsSection />
         <CertificationsSection />
         <ContactSection />
+        <LocationSection />
+        <SiteFooter />
         <ChapterRail footerRef={footerRef} />
       </main>
       <HeroIntroReveal onFinish={setHeroIntroFinished} />

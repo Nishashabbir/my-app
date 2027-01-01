@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 
+const linkedinCertificationsUrl = 'https://www.linkedin.com/in/nisha-shabbir-696758308/details/certifications/'
+
 const credentials = [
-  { name: 'Microsoft Azure', field: 'CLOUD COMPUTING', issuer: 'Microsoft', echo: 'AZURE', file: '/certificates/microsoft-azure.pdf' },
-  { name: 'AI Professional Certificate', field: 'ARTIFICIAL INTELLIGENCE', issuer: 'Google', echo: 'GOOGLE AI', file: '/certificates/google-ai-professional.pdf' },
-  { name: 'Agentic & Generative AI Application Developer', field: 'AI APPLICATION DEVELOPMENT', issuer: 'Pak Angels & HEC', echo: 'AGENTIC AI', file: '/certificates/agentic-generative-ai.pdf' },
-  { name: 'Web Developer', field: 'WEB DEVELOPMENT', issuer: 'NAVTTC Pakistan', echo: 'WEB', file: '/certificates/web-developer.pdf' },
+  { name: 'Microsoft Azure', field: 'CLOUD COMPUTING', issuer: 'Microsoft', echo: 'AZURE' },
+  { name: 'AI Professional Certificate', field: 'ARTIFICIAL INTELLIGENCE', issuer: 'Google', echo: 'GOOGLE AI' },
+  { name: 'Agentic & Generative AI Application Developer', field: 'AI APPLICATION DEVELOPMENT', issuer: 'Pak Angels & HEC', echo: 'AGENTIC AI' },
+  { name: 'Web Developer', field: 'WEB DEVELOPMENT', issuer: 'NAVTTC Pakistan', echo: 'WEB' },
 ]
 
 export default function CertificationsSection() {
@@ -44,8 +46,8 @@ export default function CertificationsSection() {
           <div className="credentials-showcase__detail" aria-live="polite">
             <p>{credential.issuer}</p>
             <h3>{credential.name}</h3>
-            <a className="credentials-showcase__certificate" href={credential.file} target="_blank" rel="noreferrer">
-              SEE THE CERTIFICATE <span aria-hidden="true">↗</span>
+            <a className="credentials-showcase__certificate" href={linkedinCertificationsUrl} target="_blank" rel="noreferrer">
+              VIEW ON LINKEDIN <span aria-hidden="true">↗</span>
             </a>
           </div>
           <nav className="credentials-showcase__nav" aria-label="Choose a certification">
