@@ -3,7 +3,7 @@ import portrait from '../assets/hero3.png'
 const navigation = [
   { label: 'HOME', href: '#home' },
   { label: 'ABOUT', href: '#statement' },
-  { label: 'SERVICES', href: '#skills' },
+  { label: 'SERVICES', href: '#services' },
   { label: 'WORK', href: '#projects' },
   { label: 'BLOG', href: 'https://www.linkedin.com/in/nisha-shabbir-696758308/' },
   { label: 'CONTACT US', href: '#contact' },
@@ -13,9 +13,9 @@ const socials = [
   { label: 'GITHUB', href: 'https://github.com/Nishashabbir' },
 ]
 
-export default function Hero({ marqueeRef }) {
+export default function Hero({ marqueeRef, introFinished }) {
   return (
-    <section className="hero" id="home" aria-label="Introduction">
+    <section className={`hero${introFinished ? ' hero--intro-ready' : ''}`} id="home" aria-label="Introduction">
       <div className="hero__background" aria-hidden="true" />
 
       <aside className="hero__description" aria-label="About me">
@@ -23,8 +23,7 @@ export default function Hero({ marqueeRef }) {
           Hi, I am <span className="hero__name">Nisha Shabbir</span>.
         </p>
         <p>
-          I create full-stack web experiences using React, JavaScript, and Python, and work with Microsoft Azure to support reliable cloud solutions. I also use AI and automation tools like n8n and GoHighLevel to build practical, efficient workflows.
-        </p>
+I create full-stack web experiences using React, JavaScript, and Python, and work with Microsoft Azure to support reliable cloud solutions. I also use AI and automation tools like n8n and GoHighLevel to build practical, efficient workflows.        </p>
       </aside>
 
       <nav className="hero__navigation" aria-label="Main navigation">
